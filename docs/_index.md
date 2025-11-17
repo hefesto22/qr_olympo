@@ -1,7 +1,7 @@
 ---
 title: v1
-slogan: Qr Code Input to generate Qr Code with designing options for filamentPHP
-githubUrl: https://github.com/lara-zeus/qr
-branch: v1.x
+slogan: QR Code generator with designing options for FilamentPHP
+githubUrl: https://github.com/olympo/qr
+branch: main
 icon: heroicon-o-qr-code
 ---

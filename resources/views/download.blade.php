@@ -1,7 +1,7 @@
 <div
     class="flex flex-col gap-2 items-center justify-center"
     x-ignore
-    x-load-src="{{ \Filament\Support\Facades\FilamentAsset::getAlpineComponentSrc('qr','lara-zeus/qr') }}"
+    x-load-src="{{ \Filament\Support\Facades\FilamentAsset::getAlpineComponentSrc('qr','olympo/qr') }}"
     x-load
     x-data="qrPlugin({
         state: '{{ $statePath }}',
@@ -9,9 +9,9 @@
 >
     <div class="flex flex-col justify-center items-center" x-ref="qr">
         @if(optional($options)['type'] === 'png')
-            <img alt="" src="data:png;base64,{{ base64_encode(\LaraZeus\Qr\Facades\Qr::output($data,$options)) }}" />
+            <img alt="" src="data:png;base64,{{ base64_encode(\Olympo\Qr\Facades\Qr::output($data,$options)) }}" />
         @else
-            {{ \LaraZeus\Qr\Facades\Qr::output($data,$options) }}
+            {{ \Olympo\Qr\Facades\Qr::output($data,$options) }}
         @endif
     </div>
 

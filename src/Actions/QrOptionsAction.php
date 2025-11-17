@@ -1,11 +1,11 @@
 <?php
 
-namespace LaraZeus\Qr\Actions;
+namespace Olympo\Qr\Actions;
 
 use Filament\Forms\Components\Actions\Action;
 use Filament\Forms\Get;
 use Filament\Forms\Set;
-use LaraZeus\Qr\Facades\Qr;
+use Olympo\Qr\Facades\Qr;
 
 class QrOptionsAction extends Action
 {

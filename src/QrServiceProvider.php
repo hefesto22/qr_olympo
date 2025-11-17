@@ -1,6 +1,6 @@
 <?php
 
-namespace LaraZeus\Qr;
+namespace Olympo\Qr;
 
 use Filament\Support\Assets\AlpineComponent;
 use Filament\Support\Facades\FilamentAsset;
@@ -9,7 +9,7 @@ use Spatie\LaravelPackageTools\PackageServiceProvider;
 
 class QrServiceProvider extends PackageServiceProvider
 {
-    public static string $name = 'zeus-qr';
+    public static string $name = 'olympo-qr';
 
     public function configurePackage(Package $package): void
     {
@@ -23,6 +23,6 @@ class QrServiceProvider extends PackageServiceProvider
     {
         FilamentAsset::register([
             AlpineComponent::make('qr', __DIR__ . '/../resources/dist/qr.js'),
-        ], 'lara-zeus/qr');
+        ], 'olympo/qr');
     }
 }

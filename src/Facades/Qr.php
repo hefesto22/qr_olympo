@@ -1,6 +1,6 @@
 <?php
 
-namespace LaraZeus\Qr\Facades;
+namespace Olympo\Qr\Facades;
 
 use Filament\Forms\Components\ColorPicker;
 use Filament\Forms\Components\FileUpload;
@@ -345,7 +345,7 @@ class Qr extends Facade
         ?string $fileName = null
     ): HtmlString {
         return new HtmlString(
-            view('zeus-qr::download', [
+            view('olympo-qr::download', [
                 'optionsStatePath' => $optionsStatePath,
                 'statePath' => $statePath,
                 'fileName' => $fileName,

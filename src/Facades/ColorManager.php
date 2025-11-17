@@ -1,6 +1,6 @@
 <?php
 
-namespace LaraZeus\Qr\Facades;
+namespace Olympo\Qr\Facades;
 
 use Spatie\Color\Rgb;
 use Spatie\Color\Rgba;

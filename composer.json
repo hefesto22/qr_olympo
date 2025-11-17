@@ -1,29 +1,28 @@
 {
-    "name": "lara-zeus/qr",
-    "description": "Zeus Qr Code Input to generate Qr Code with designing options for filamentPHP",
+    "name": "olympo/qr",
+    "description": "QR Code generator with designing options for FilamentPHP",
     "keywords": [
         "laravel",
-        "lara-zeus",
         "qr",
         "code",
         "design",
         "input",
-        "coulmn",
+        "column",
         "field",
         "generator",
         "filamentphp"
     ],
-    "homepage": "https://larazeus.com/qr",
+    "homepage": "https://github.com/olympo/qr",
     "support": {
-        "issues": "https://github.com/lara-zeus/qr/issues",
-        "source": "https://github.com/lara-zeus/qr"
+        "issues": "https://github.com/olympo/qr/issues",
+        "source": "https://github.com/olympo/qr"
     },
     "license": "MIT",
     "type": "library",
     "authors": [
         {
-            "name": "Lara Zeus (Ash)",
-            "email": "info@larazeus.com"
+            "name": "Olympo",
+            "email": "contact@olympo.dev"
         }
     ],
     "require": {
@@ -42,7 +41,7 @@
     },
     "autoload": {
         "psr-4": {
-            "LaraZeus\\Qr\\": "src"
+            "Olympo\\Qr\\": "src"
         }
     },
     "scripts": {
@@ -61,7 +60,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "LaraZeus\\Qr\\QrServiceProvider"
+                "Olympo\\Qr\\QrServiceProvider"
             ]
         }
     },

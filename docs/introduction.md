@@ -4,9 +4,9 @@ weight: 1
 ---
 
 ## Introduction
-@zeus Qr Code Input to generate Qr Code with designing options for filamentPHP.
+Olympo QR Code generator with designing options for FilamentPHP.
 
-**[Demo](https://demo.larazeus.com/admin/components-demo/qr-code) · [Github](https://github.com/lara-zeus/qr) · [Discord](https://discord.com/channels/883083792112300104/1282761455896363068)**
+**[Github](https://github.com/olympo/qr)**
 
 
 ## Features
@@ -25,16 +25,6 @@ weight: 1
     - Eye Color (inner,outer)
     - Eye style (square, circle)
 
-## Screenshots
-
-![](https://larazeus.com/images/screenshots/qr/form-1.webp)
-
-![](https://larazeus.com/images/screenshots/qr/form-2.webp)
-
 ## Support
 
-Available support channels:
-
-* Join our channel on [Discord](https://discord.com/channels/883083792112300104/1282761455896363068)
-* Open an issue on [GitHub](https://github.com/lara-zeus/qr/issues)
-* Email us using the [contact center](https://larazeus.com/contact-us)
+* Open an issue on [GitHub](https://github.com/olympo/qr/issues)

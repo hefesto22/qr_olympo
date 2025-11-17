@@ -1,12 +1,12 @@
 <?php
 
-namespace LaraZeus\Qr\Components;
+namespace Olympo\Qr\Components;
 
 use Filament\Forms\Components\Component;
 use Filament\Forms\Components\Concerns\HasName;
 use Filament\Forms\Components\Hidden;
 use Filament\Forms\Components\TextInput;
-use LaraZeus\Qr\Actions\QrOptionsAction;
+use Olympo\Qr\Actions\QrOptionsAction;
 
 class Qr extends Component
 {

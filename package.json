@@ -1,14 +1,14 @@
 {
-  "name": "lara-zeus-qr",
+  "name": "olympo-qr",
   "version": "1.0.0",
-  "description": "",
+  "description": "QR Code generator with designing options for FilamentPHP",
   "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "",
-  "license": "ISC",
+  "author": "Olympo",
+  "license": "MIT",
   "devDependencies": {
     "dom-to-image": "^2.6.0",
     "esbuild": "^0.19.9",

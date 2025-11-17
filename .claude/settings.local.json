@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(vendor/bin/pint:*)",
+      "Bash(vendor/bin/phpstan analyse:*)",
+      "Bash(npm install:*)",
+      "Bash(composer dump-autoload:*)",
+      "Bash(test:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

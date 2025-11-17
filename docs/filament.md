@@ -1,6 +1,6 @@
-# Zeus Qr Field
+# Olympo QR
 
-Qr Code Input to generate Qr Code with designing options for filamentPHP
+QR Code generator with designing options for FilamentPHP
 
 ## Features
 
@@ -18,15 +18,8 @@ Qr Code Input to generate Qr Code with designing options for filamentPHP
     - Eye Color (inner,outer)
     - Eye style (square, circle)
 
-## Screenshots
-
-![](https://larazeus.com/images/screenshots/qr/form-1.webp)
-![](https://larazeus.com/images/screenshots/qr/form-2.webp)
-
 ## More Details
-**✨ to learn more about Qr, please visit:**
 
-- [Discord](https://discord.com/channels/883083792112300104/1282761455896363068)
-- [Docs](https://larazeus.com/docs/qr)
-- [Github](https://github.com/lara-zeus/qr)
-- [Demo](https://demo.larazeus.com/admin/components-demo/qr-code)
+**✨ to learn more about Olympo QR, please visit:**
+
+- [Github](https://github.com/olympo/qr)
